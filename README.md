@@ -42,6 +42,8 @@ This project cleans raw clinical records, analyzes feature correlations and vari
 ### Model Benchmarking & ROC Curves
 ![ROC Curve Comparison](output/roc_comparison.png)
 ![Classification Performance Comparison](output/model_comparison.png)
+
+### Confusion Matrix (RBF Kernel SVM)
 ![Confusion Matrix](output/confusion_matrix.png)
 
 ### PCA Subspace & 2D RBF Decision Boundary
