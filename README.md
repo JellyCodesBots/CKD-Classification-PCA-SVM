@@ -2,6 +2,9 @@
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=JellyCodesBots/CKD-Detection-PCA-SVM&file=CKD_PCA_SVM.mlx)
 
+> [!CAUTION]
+> **Disclaimer:** This is an academic project developed for educational purposes only. It is not a certified medical tool and should not be used for clinical diagnosis, patient screening, or medical decision-making.
+
 A MATLAB machine learning pipeline for clinical data preprocessing, dimensionality reduction, and binary classification on the **UCI Chronic Kidney Disease (CKD) dataset** ($N = 400$ patients, $24$ clinical features).
 
 ## Overview
