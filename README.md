@@ -33,6 +33,20 @@ This project cleans raw clinical records, analyzes feature correlations and vari
 * **Overall Winner:** **RBF Kernel SVM** achieved the highest overall generalization performance across 5-fold cross-validation (`99.50%` accuracy, `0.9894` MCC, and `1.0000` ROC-AUC).
 * **PCA Subspace Behavior:** In compressed low-dimensional PCA subspaces ($k \le 8$), the non-linear **RBF kernel outperforms the Linear kernel** (reaching `100%` holdout test accuracy at $k = 8$). At higher dimensions ($k \ge 12$), the feature space becomes nearly linearly separable, allowing the Linear SVM to match or slightly edge out RBF on the single holdout split without overfitting minor variance components.
 
+## Visualizations
+
+### Feature Correlation & PCA Variance Analysis
+![Correlation Heatmap](output/correlation_heatmap.png)
+![PCA Variance Analysis](output/pca_variance.png)
+
+### Model Benchmarking & ROC Curves
+![ROC Curve Comparison](output/roc_comparison.png)
+![Classification Performance Comparison](output/model_comparison.png)
+![Confusion Matrix](output/confusion_matrix.png)
+
+### PCA Subspace & 2D RBF Decision Boundary
+![PCA Subspace and Decision Boundary](output/pca_subspace_decision_boundary.png)
+
 ## Repository Contents
 * `kidney_disease.csv` — Uncleaned UCI Chronic Kidney Disease dataset (400 instances, 25 attributes + ID).
 * `CKD_PCA_SVM.mlx` — Interactive MATLAB Live Script containing code and inline visualizations.
