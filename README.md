@@ -38,19 +38,53 @@ This project cleans raw clinical records, analyzes feature correlations and vari
 
 ## Visualizations
 
-### Feature Correlation & PCA Variance Analysis
-![Correlation Heatmap](output/correlation_heatmap.png)
-![PCA Variance Analysis](output/pca_variance.png)
+<details open>
+<summary><h3>1. Feature Correlation & PCA Variance Analysis</h3></summary>
 
-### Model Benchmarking & ROC Curves
-![ROC Curve Comparison](output/roc_comparison.png)
-![Classification Performance Comparison](output/model_comparison.png)
+<table>
+  <tr>
+    <th>Clinical Feature Correlation Heatmap</th>
+    <th>PCA Scree Plot & Cumulative Variance</th>
+  </tr>
+  <tr>
+    <td><img src="output/correlation_heatmap.png" alt="Correlation Heatmap"></td>
+    <td><img src="output/pca_variance.png" alt="PCA Variance Analysis"></td>
+  </tr>
+</table>
 
-### Confusion Matrix (RBF Kernel SVM)
-![Confusion Matrix](output/confusion_matrix.png)
+</details>
 
-### PCA Subspace & 2D RBF Decision Boundary
-![PCA Subspace and Decision Boundary](output/pca_subspace_decision_boundary.png)
+<details>
+<summary><h3>2. Model Benchmarking & ROC Curves</h3></summary>
+
+<table>
+  <tr>
+    <th>Zoomed ROC Curve Comparison</th>
+    <th>Classification Performance & MCC</th>
+  </tr>
+  <tr>
+    <td><img src="output/roc_comparison.png" alt="ROC Curve Comparison"></td>
+    <td><img src="output/model_comparison.png" alt="Classification Performance Comparison"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><h3>3. Confusion Matrix & 2D PCA Decision Boundary</h3></summary>
+
+<table>
+  <tr>
+    <th>5-Fold CV Confusion Matrix (RBF SVM)</th>
+    <th>PCA Subspace & 2D RBF Decision Boundary</th>
+  </tr>
+  <tr>
+    <td><img src="output/confusion_matrix.png" alt="Confusion Matrix"></td>
+    <td><img src="output/pca_subspace_decision_boundary.png" alt="PCA Subspace and Decision Boundary"></td>
+  </tr>
+</table>
+
+</details>
 
 ## Repository Contents
 ```text
