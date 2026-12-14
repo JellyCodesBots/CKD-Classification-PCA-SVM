@@ -1,6 +1,6 @@
 # CKD-Detection-PCA-SVM
 
-[![Open in MATLAB Online](https://mathworks.com)](https://mathworks.com)
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=JellyCodesBots/CKD-Detection-PCA-SVM&file=CKD_PCA_SVM.mlx)
 
 A MATLAB machine learning pipeline for clinical data preprocessing, dimensionality reduction, and binary classification on the **UCI Chronic Kidney Disease (CKD) dataset** ($N = 400$ patients, $24$ clinical features).
 
@@ -50,5 +50,5 @@ This project cleans raw clinical records, analyzes feature correlations and vari
 3. Open `CKD_PCA_SVM.mlx` (or `CKD_PCA_SVM.m`) and click **Run**.
 
 ## Dataset Attribution & Credits
-* **Original Dataset:** Rubini, L., Soundarapandian, P., & Eswaran, P. (2015). *Chronic Kidney Disease* [Dataset]. UCI Machine Learning Repository. https://doi.org
-* **GitHub CSV Source:** The uncleaned `kidney_disease.csv` file used in this project was obtained from [rajib1346/MLCkd-Source_Code](https://github.com).
+* **Original Dataset:** Rubini, L., Soundarapandian, P., & Eswaran, P. (2015). *Chronic Kidney Disease* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5G020
+* **GitHub CSV Source:** The uncleaned `kidney_disease.csv` file used in this project was obtained from [rajib1346/MLCkd-Source_Code](https://github.com/rajib1346/MLCkd-Source_Code/blob/main/Datasets/kidney_disease.csv).
